@@ -1,7 +1,7 @@
 Content:
 * [Vision document](Vision document)
 * [Requirements](Requirements)
-   * [Use-Case Diagram](Use-Case Diagram)
+   * [Use Case Diagram](Use Case Diagram)
    * [Domain model](Domain model)
    * [Sequence diagrams](Sequence diagrams)
    * [Wireframes](Wireframes)
